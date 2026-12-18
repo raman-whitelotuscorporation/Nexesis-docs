@@ -1,18 +1,18 @@
 ---
 title: Database Architecture
-description: WhiteLotusAI database infrastructure, data ownership, vector storage, persistence boundaries, security, and verification requirements.
+description: Nexesis database infrastructure, data ownership, vector storage, persistence boundaries, security, and verification requirements.
 ---
 
 # :material-database-cog-outline: Database Architecture
 
 > **Document type:** Technical Architecture — Database Specification  
-> **Product:** WhiteLotus AI  
-> **Organization:** Whitelotus Corporation  
+> **Product:** Nexesis  
+> **Organization:** Nexesis  
 > **Product stage:** Beta  
 > **Status:** Initial source-inspected baseline  
 > **Audience:** Backend engineers, QA engineers, DevOps, security reviewers, and technical stakeholders
 
-This document describes the database-related infrastructure identified in the WhiteLotusAI repository, distinguishes verified implementation details from unresolved questions, and defines the evidence required to establish a complete database specification.
+This document describes the database-related infrastructure identified in the Nexesis repository, distinguishes verified implementation details from unresolved questions, and defines the evidence required to establish a complete database specification.
 
 !!! info "Documentation scope"
 
@@ -20,7 +20,7 @@ This document describes the database-related infrastructure identified in the Wh
 
 ## 1. Purpose and Scope
 
-WhiteLotusAI uses PostgreSQL for relational application records and pgvector-backed document chunks, Redis for rate limiting, expiring Chat memory, retrieval/provider caches, and short-lived OAuth state, and RabbitMQ for service messaging. These components have distinct responsibilities; Redis and RabbitMQ are not substitutes for the durable relational and vector data stores.
+Nexesis uses PostgreSQL for relational application records and pgvector-backed document chunks, Redis for rate limiting, expiring Chat memory, retrieval/provider caches, and short-lived OAuth state, and RabbitMQ for service messaging. These components have distinct responsibilities; Redis and RabbitMQ are not substitutes for the durable relational and vector data stores.
 
 The inspected source establishes the following implementation facts:
 

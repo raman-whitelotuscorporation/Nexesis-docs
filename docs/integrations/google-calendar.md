@@ -1,11 +1,11 @@
 ---
 title: Google Calendar Integration
-description: Source-reviewed architecture, tool definitions, OAuth configuration, event operations, and read-only security findings for WhiteLotusAI's Google Calendar integration.
+description: Source-reviewed architecture, tool definitions, OAuth configuration, event operations, and read-only security findings for Nexesis's Google Calendar integration.
 ---
 
 # :material-calendar: Google Calendar Integration
 
-The Google Calendar integration connects WhiteLotusAI's conversational interface to Google Calendar through the chat plugin and integrations service. It provides event retrieval and contains implementation paths for event creation and deletion.
+The Google Calendar integration connects Nexesis's conversational interface to Google Calendar through the chat plugin and integrations service. It provides event retrieval and contains implementation paths for event creation and deletion.
 
 This document describes the implementation identified in the available source snapshot. It does not certify production availability, end-to-end correctness, or enforcement of the intended read-only security policy.
 
@@ -70,7 +70,7 @@ The effective external URL depends on gateway routing, environment configuration
     
 ```mermaid
 flowchart TD
-    U["User request"] --> C["WhiteLotusAI\n chat"]
+    U["User request"] --> C["Nexesis\n chat"]
     C --> P["Google Calendar\n plugin"]
     P --> R["Formatted\n response"]
     P --> I["Integrations\n service"]
@@ -219,7 +219,7 @@ The inspected implementation follows this logical sequence.
 ```mermaid
 sequenceDiagram
     actor U as User
-    participant F as WhiteLotusAI Frontend
+    participant F as Nexesis Frontend
     participant I as Integrations Service
     participant G as Google OAuth
     participant S as User Service

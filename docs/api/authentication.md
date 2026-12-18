@@ -1,11 +1,11 @@
 ---
 title: Authentication and Authorization
-description: WhiteLotusAI REST API authentication, JWT lifecycle, role-based access control, and security verification findings.
+description: Nexesis REST API authentication, JWT lifecycle, role-based access control, and security verification findings.
 ---
 
 # :material-key: Authentication and Authorization
 
-This page documents the authentication and authorization mechanisms identified in the WhiteLotusAI REST API gateway source. It describes the JWT lifecycle, protected routes, role-based access control (RBAC), identity propagation, and outstanding security verification items.
+This page documents the authentication and authorization mechanisms identified in the Nexesis REST API gateway source. It describes the JWT lifecycle, protected routes, role-based access control (RBAC), identity propagation, and outstanding security verification items.
 
 !!! info "Documentation status"
     **Scope:** Source-inspected gateway implementation  
@@ -16,7 +16,7 @@ This page documents the authentication and authorization mechanisms identified i
 
 ## 1. Overview
 
-WhiteLotusAI uses JSON Web Tokens (JWTs) to authenticate API requests at the REST API gateway. The gateway issues access and refresh tokens following successful authentication operations, validates access tokens on protected routes, and maintains refresh-token records in Redis.
+Nexesis uses JSON Web Tokens (JWTs) to authenticate API requests at the REST API gateway. The gateway issues access and refresh tokens following successful authentication operations, validates access tokens on protected routes, and maintains refresh-token records in Redis.
 
 The implementation separates authentication from authorization:
 

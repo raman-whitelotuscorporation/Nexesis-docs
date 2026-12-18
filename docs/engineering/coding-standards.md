@@ -1,6 +1,6 @@
 ---
 title: Coding Standards
-description: Engineering conventions for maintainable Python services, secure AI orchestration, API design, testing, and code reviews in WhiteLotusAI.
+description: Engineering conventions for maintainable Python services, secure AI orchestration, API design, testing, and code reviews in Nexesis.
 ---
 
 # :material-code-braces: Coding Standards
@@ -9,7 +9,7 @@ description: Engineering conventions for maintainable Python services, secure AI
 > **Scope:** Application services, APIs, AI orchestration, integrations, tests, and supporting infrastructure  
 > **Status:** Baseline engineering policy
 
-This document defines the coding practices expected across WhiteLotusAI. Its purpose is to keep the codebase maintainable, secure, testable, and consistent as the platform evolves.
+This document defines the coding practices expected across Nexesis. Its purpose is to keep the codebase maintainable, secure, testable, and consistent as the platform evolves.
 
 These standards complement the repository's existing dependency constraints, configuration, and CI workflows. Where a tool or convention has not yet been formally adopted, follow the existing project implementation rather than introducing an unapproved requirement.
 
@@ -71,7 +71,7 @@ All contributions should follow these principles.
 
 ## 2. Code ownership and separation of responsibilities
 
-WhiteLotusAI includes application services, AI orchestration, external integrations, and persistence. Keep responsibilities explicit so that changes remain independently testable.
+Nexesis includes application services, AI orchestration, external integrations, and persistence. Keep responsibilities explicit so that changes remain independently testable.
 
 ```mermaid
 flowchart TD
@@ -484,4 +484,4 @@ A change is ready to merge when its implementation, verification, and operationa
 </div>
 </div>
 
-[^1]: Examples in this document illustrate recommended patterns. They are not evidence that a specific library, route, exception class, test fixture, or CI command is already implemented in WhiteLotusAI.
+[^1]: Examples in this document illustrate recommended patterns. They are not evidence that a specific library, route, exception class, test fixture, or CI command is already implemented in Nexesis.

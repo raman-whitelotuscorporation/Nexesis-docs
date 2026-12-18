@@ -1,11 +1,11 @@
 ---
 title: Configuration Reference
-description: Configuration sources, service endpoints, environment-specific requirements, validation procedures, and secret-management practices for WhiteLotusAI.
+description: Configuration sources, service endpoints, environment-specific requirements, validation procedures, and secret-management practices for Nexesis.
 ---
 
 # :material-file-cog-outline: Configuration Reference
 
-This reference describes the configuration baseline currently observed for WhiteLotusAI. It covers configuration sources, service addresses, environment-specific settings, validation procedures, and security expectations for local development and production deployment.
+This reference describes the configuration baseline currently observed for Nexesis. It covers configuration sources, service addresses, environment-specific settings, validation procedures, and security expectations for local development and production deployment.
 
 The goal is to make configuration changes predictable, reviewable, and maintainable without embedding secrets in source code or documentation.
 
@@ -14,7 +14,7 @@ The goal is to make configuration changes predictable, reviewable, and maintaina
 
 ## 1. Configuration principles
 
-WhiteLotusAI configuration should follow these principles:
+Nexesis configuration should follow these principles:
 
 1. **Separate environments.** Use distinct, explicitly configured values for development and production.
 2. **Keep secrets out of source control.** Do not commit passwords, API keys, OAuth client secrets, refresh tokens, signing keys, or encryption keys.

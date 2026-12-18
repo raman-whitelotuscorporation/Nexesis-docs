@@ -1,11 +1,11 @@
 ---
 title: Jira Integration
-description: Architecture, OAuth authentication, Jira Cloud API behavior, read-only authorization, security controls, troubleshooting, and release verification for WhiteLotusAI.
+description: Architecture, OAuth authentication, Jira Cloud API behavior, read-only authorization, security controls, troubleshooting, and release verification for Nexesis.
 ---
 
 # :material-jira: Jira Integration
 
-The Jira integration connects WhiteLotusAI to Jira Cloud so users can retrieve project and issue information through conversational requests.
+The Jira integration connects Nexesis to Jira Cloud so users can retrieve project and issue information through conversational requests.
 
 !!! info "Documentation status"
     **Source-inspected baseline.** Jira Cloud OAuth, project listing, issue search, issue retrieval, and issue creation are present in the repository. End-to-end behavior, authorization boundaries, and production readiness require verification.
@@ -15,7 +15,7 @@ The Jira integration connects WhiteLotusAI to Jira Cloud so users can retrieve p
 
 ## 1. Purpose and scope
 
-The integration provides a path between the WhiteLotusAI chat service, its integrations service, and the Jira Cloud REST API v3.
+The integration provides a path between the Nexesis chat service, its integrations service, and the Jira Cloud REST API v3.
 
 The source currently represents the following capabilities:
 
@@ -49,7 +49,7 @@ The integration consists of the chat plugin, tool registry and permission checks
 
 ```mermaid
 flowchart TD
-    U["User request"] --> C["WhiteLotusAI\n chat service"]
+    U["User request"] --> C["Nexesis\n chat service"]
     C --> R["Tool registry\n and\n authorization"]
     R --> P{"Approved\n operation?"}
 
@@ -214,7 +214,7 @@ The OAuth handlers are defined in `integrations/package/app/handlers/integration
 ```mermaid
 sequenceDiagram
     participant U as User browser
-    participant W as WhiteLotusAI
+    participant W as Nexesis
     participant S as OAuth state store
     participant A as Atlassian
 

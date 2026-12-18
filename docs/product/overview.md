@@ -1,13 +1,13 @@
 ---
 title: Product Overview
-description: Product scope, current repository-backed capabilities, architecture, constraints, and verification requirements for WhiteLotusAI.
+description: Product scope, current repository-backed capabilities, architecture, constraints, and verification requirements for Nexesis.
 ---
 
-# :material-view-dashboard: WhiteLotusAI - Product Overview
+# :material-view-dashboard: Nexesis - Product Overview
 
 > **Product clarity. Engineering precision. Operational confidence.**
 
-WhiteLotusAI is an AI assistant platform with a Next.js frontend and a Python multi-service backend. Its repository includes LangGraph-based conversational orchestration, retrieval-augmented generation (RAG), organization and user management, durable user memory, session history, and integrations with external productivity and collaboration platforms.
+Nexesis is an AI assistant platform with a Next.js frontend and a Python multi-service backend. Its repository includes LangGraph-based conversational orchestration, retrieval-augmented generation (RAG), organization and user management, durable user memory, session history, and integrations with external productivity and collaboration platforms.
 
 This page summarizes the product scope represented in the inspected repository. It distinguishes repository evidence from behavior that still requires testing or product-owner approval.
 
@@ -37,7 +37,7 @@ This page summarizes the product scope represented in the inspected repository. 
 
 ### :material-bullseye-arrow: Purpose
 
-WhiteLotusAI brings together an AI assistant interface, conversation management, application-managed knowledge-base functionality, and supported external integrations within one application.
+Nexesis brings together an AI assistant interface, conversation management, application-managed knowledge-base functionality, and supported external integrations within one application.
 
 The repository includes components intended to support these workflows. Their complete behavior and operational guarantees must be established through appropriate verification.
 
@@ -317,7 +317,7 @@ For each implementation claim:
   <div class="wl-doc-card">
     <span class="wl-doc-card__icon" aria-hidden="true">✦</span>
     <strong class="wl-doc-card__title">Product Features</strong>
-    <p class="wl-doc-card__description">Discover WhiteLotusAI's core features, capabilities, and key product functionality.</p>
+    <p class="wl-doc-card__description">Discover Nexesis's core features, capabilities, and key product functionality.</p>
     <a class="wl-doc-card__link" href="features.md">Explore product features <span aria-hidden="true">→</span></a>
   </div>
   <div class="wl-doc-card">

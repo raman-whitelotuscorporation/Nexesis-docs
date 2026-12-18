@@ -1,6 +1,6 @@
 ---
 title: AWS Deployment
-description: AWS deployment architecture, release procedures, security controls, and operational readiness for WhiteLotusAI.
+description: AWS deployment architecture, release procedures, security controls, and operational readiness for Nexesis.
 ---
 
 # :material-aws: AWS Deployment
@@ -11,7 +11,7 @@ description: AWS deployment architecture, release procedures, security controls,
 
 ## 1. Purpose
 
-This document defines the infrastructure inventory, deployment workflow, security requirements, and operational controls for deploying **WhiteLotusAI** on Amazon Web Services (AWS).
+This document defines the infrastructure inventory, deployment workflow, security requirements, and operational controls for deploying **Nexesis** on Amazon Web Services (AWS).
 
 The actual instance types, network topology, managed services, public endpoints, and deployment mechanisms must be verified before this document is treated as an executable runbook. Examples and recommendations in this guide are not evidence that a particular AWS resource has already been provisioned.
 
@@ -22,7 +22,7 @@ The following diagram illustrates a recommended deployment pattern. The reposito
 ```mermaid
 flowchart TD
     U["Users\n and\n administrators"] --> TLS["HTTPS\n entry point<br/>Load balancer\n or\n approved ingress"]
-    TLS --> APP["WhiteLotusAI\n application<br/>Frontend\n and\n API gateway"]
+    TLS --> APP["Nexesis\n application<br/>Frontend\n and\n API gateway"]
     
     APP --> SVC["Application services<br/>Chat,\n integrations\n and\n workers"]
     SVC --> DB[("Database<br/>Persistent\n application data")]
@@ -174,7 +174,7 @@ flowchart TD
 
 ## 6. Container image delivery
 
-If WhiteLotusAI uses Amazon Elastic Container Registry (Amazon ECR), maintain a clear separation between image creation, publication, and deployment.
+If Nexesis uses Amazon Elastic Container Registry (Amazon ECR), maintain a clear separation between image creation, publication, and deployment.
 
 | Control | Requirement |
 |---|---|
@@ -381,7 +381,7 @@ Maintain a record for each production release.
     <span class="wl-doc-card__icon" aria-hidden="true">⌘</span>
     <strong class="wl-doc-card__title">Architecture Overview</strong>
     <p class="wl-doc-card__description">
-      Review WhiteLotusAI's application components, service boundaries, infrastructure, and communication patterns.
+      Review Nexesis's application components, service boundaries, infrastructure, and communication patterns.
     </p>
     <a class="wl-doc-card__link" href="../architecture/overview.md">
       Explore Architecture <span aria-hidden="true">→</span>

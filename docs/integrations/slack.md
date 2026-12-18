@@ -1,6 +1,6 @@
 ---
 title: Slack Integration
-description: Architecture, OAuth configuration, API operations, security requirements, and release-readiness checks for the WhiteLotusAI Slack integration.
+description: Architecture, OAuth configuration, API operations, security requirements, and release-readiness checks for the Nexesis Slack integration.
 tags:
   - integrations
   - slack
@@ -10,7 +10,7 @@ tags:
 
 # :material-slack: Slack Integration
 
-Connect WhiteLotusAI to Slack to discover accessible channels and retrieve recent conversations through registered integration tools.
+Connect Nexesis to Slack to discover accessible channels and retrieve recent conversations through registered integration tools.
 
 !!! WARNING
     **Release status: Not approved for production read-only use.**
@@ -23,7 +23,7 @@ Connect WhiteLotusAI to Slack to discover accessible channels and retrieve recen
 
 ## 1. Overview
 
-The Slack integration connects a user's Slack workspace to WhiteLotusAI through OAuth 2.0. The chat service selects registered tools, while the integrations service resolves credentials and communicates with the Slack Web API.
+The Slack integration connects a user's Slack workspace to Nexesis through OAuth 2.0. The chat service selects registered tools, while the integrations service resolves credentials and communicates with the Slack Web API.
 
 The initial release is intended to be **read-only**.
 
@@ -180,7 +180,7 @@ The handlers are implemented in `integrations/package/app/handlers/integration_h
 sequenceDiagram
     autonumber
     actor U as User
-    participant F as WhiteLotusAI frontend
+    participant F as Nexesis frontend
     participant I as Integrations service
     participant S as Slack OAuth
     participant DB as Connection storage

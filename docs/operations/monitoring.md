@@ -1,6 +1,6 @@
 ---
 title: Monitoring and Observability
-description: Operational monitoring, structured logging, alerting, health checks, and incident diagnostics for WhiteLotusAI.
+description: Operational monitoring, structured logging, alerting, health checks, and incident diagnostics for Nexesis.
 ---
 
 # :material-monitor-eye: Monitoring and Observability
@@ -9,7 +9,7 @@ description: Operational monitoring, structured logging, alerting, health checks
 
 Monitoring and observability help operators detect service failures, investigate incidents, identify capacity constraints, and maintain reliable AI-assisted workflows without unnecessarily exposing sensitive business information.
 
-This guide defines the recommended monitoring approach for **WhiteLotusAI** across its application services, AI orchestration, integrations, background workers, and infrastructure.
+This guide defines the recommended monitoring approach for **Nexesis** across its application services, AI orchestration, integrations, background workers, and infrastructure.
 
 !!! info "Implementation status"
     This document describes monitoring requirements and recommended practices. A documented metric, health check, dashboard, or alert is not evidence that the corresponding capability has been implemented or verified.

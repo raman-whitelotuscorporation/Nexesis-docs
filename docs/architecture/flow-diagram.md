@@ -1,16 +1,16 @@
 ---
 title: System Flow Diagram
-description: WhiteLotus AI architecture reference covering system components, request processing, LangGraph orchestration, read-only integrations, RAG, data flows, security boundaries, and deployment.
+description: Nexesis architecture reference covering system components, request processing, LangGraph orchestration, read-only integrations, RAG, data flows, security boundaries, and deployment.
 ---
 
-# :material-graph-outline: WhiteLotus AI — System Flow Diagram
+# :material-graph-outline: Nexesis — System Flow Diagram
 
 > **Document type:** Technical architecture reference  
-> **Organization:** Whitelotus Corporation  
+> **Organization:** Nexesis  
 > **Document owner:** Product and Engineering  
 > **Status:** Architecture reference; implementation details require source verification
 
-This document describes the logical architecture and principal processing flows of WhiteLotus AI. It serves as a common reference for understanding the frontend, API gateway, application services, AI orchestration, integrations, retrieval pipeline, and supporting infrastructure.
+This document describes the logical architecture and principal processing flows of Nexesis. It serves as a common reference for understanding the frontend, API gateway, application services, AI orchestration, integrations, retrieval pipeline, and supporting infrastructure.
 
 The diagrams illustrate architectural relationships and intended processing paths. They must not be interpreted as proof of specific runtime calls, deployment topology, persistence behavior, or active configuration without verification against the current source code and deployment manifests.
 
@@ -32,7 +32,7 @@ The diagrams illustrate architectural relationships and intended processing path
 
 ## 1. High-Level System Architecture
 
-The following diagram shows the principal components of WhiteLotus AI and their logical relationships.
+The following diagram shows the principal components of Nexesis and their logical relationships.
 
 ### :material-lan: Diagram A — System Entry and Application Services
 
@@ -418,7 +418,7 @@ flowchart TD
 
 ## 3. AI Orchestration and LangGraph
 
-WhiteLotus AI uses a graph-based orchestration approach to coordinate request processing and tool execution.
+Nexesis uses a graph-based orchestration approach to coordinate request processing and tool execution.
 
 ```mermaid
 flowchart TD

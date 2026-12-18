@@ -1,7 +1,7 @@
 [project]
 name = "docs"
 version = "0.1.0"
-description = "WhiteLotusAI documentation"
+description = "Nexesis documentation"
 requires-python = ">=3.12"
 dependencies = [
     "zensical",

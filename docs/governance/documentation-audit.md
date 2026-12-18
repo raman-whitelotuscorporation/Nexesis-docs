@@ -1,6 +1,6 @@
 ---
 title: Documentation Audit and Governance
-description: Audit findings, evidence requirements, remediation priorities, and governance standards for WhiteLotusAI documentation.
+description: Audit findings, evidence requirements, remediation priorities, and governance standards for Nexesis documentation.
 tags:
   - governance
   - documentation
@@ -10,7 +10,7 @@ tags:
 
 # :material-text-box-search-outline: Documentation Audit and Governance
 
-This document establishes the audit baseline, verification requirements, outstanding investigation items, and maintenance process for WhiteLotusAI documentation.
+This document establishes the audit baseline, verification requirements, outstanding investigation items, and maintenance process for Nexesis documentation.
 
 It helps the engineering team maintain documentation that is accurate, traceable to the implementation, security-conscious, and suitable for ongoing beta development.
 
@@ -402,7 +402,7 @@ Maintain a concise record for each audit cycle. Update it only when new evidence
 
 | Field | Value |
 |---|---|
-| Audit scope | WhiteLotusAI beta documentation and inspected repository configuration |
+| Audit scope | Nexesis beta documentation and inspected repository configuration |
 | Audit type | Expanded source-inspected documentation refresh |
 | Documentation generator | Zensical |
 | Latest reported build result | Not run during this review; Zensical dependency installation was blocked by unavailable package-index access |

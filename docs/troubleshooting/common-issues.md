@@ -1,11 +1,11 @@
 ---
 title: Troubleshooting Guide
-description: Diagnose, investigate, and resolve common WhiteLotusAI application, database, integration, AI workflow, and deployment failures.
+description: Diagnose, investigate, and resolve common Nexesis application, database, integration, AI workflow, and deployment failures.
 ---
 
 # :material-wrench-clock: Troubleshooting Guide
 
-This guide provides a consistent, evidence-driven approach to diagnosing and resolving failures across WhiteLotusAI. It covers application startup, database connectivity, OAuth integrations, AI orchestration, HTTP errors, and deployment infrastructure.
+This guide provides a consistent, evidence-driven approach to diagnosing and resolving failures across Nexesis. It covers application startup, database connectivity, OAuth integrations, AI orchestration, HTTP errors, and deployment infrastructure.
 
 The objective is to identify the underlying cause, restore expected behavior safely, and document the resolution so that the issue can be prevented from recurring.
 

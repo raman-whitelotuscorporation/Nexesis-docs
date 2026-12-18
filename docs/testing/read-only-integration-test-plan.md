@@ -1,6 +1,6 @@
 ---
 title: Read-Only Integration Test Plan
-description: Verification scenarios, security controls, and acceptance criteria for validating WhiteLotusAI integrations in strict read-only mode.
+description: Verification scenarios, security controls, and acceptance criteria for validating Nexesis integrations in strict read-only mode.
 ---
 
 # :material-file-certificate-outline: Read-Only Integration Test Plan
@@ -11,7 +11,7 @@ description: Verification scenarios, security controls, and acceptance criteria 
 
 ## 1. Purpose
 
-This document defines the test scenarios, verification procedures, and acceptance criteria required to validate WhiteLotusAI's integrations in strict read-only mode.
+This document defines the test scenarios, verification procedures, and acceptance criteria required to validate Nexesis's integrations in strict read-only mode.
 
 The objective is to demonstrate that:
 

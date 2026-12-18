@@ -1,11 +1,11 @@
 ---
 title: Development Environment Setup
-description: Prerequisites, local configuration, dependency installation, database initialization, application startup, and testing for WhiteLotus AI.
+description: Prerequisites, local configuration, dependency installation, database initialization, application startup, and testing for Nexesis.
 ---
 
 # :material-tools: Development Environment Setup
 
-This guide explains how to prepare, start, and verify a local development environment for **WhiteLotus AI**. It covers the frontend, Python services, supporting infrastructure, database migrations, and quality checks.
+This guide explains how to prepare, start, and verify a local development environment for **Nexesis**. It covers the frontend, Python services, supporting infrastructure, database migrations, and quality checks.
 
 !!! info "Use the checked-out repository as the source of truth"
 
@@ -248,7 +248,7 @@ This guide intentionally avoids prescribing unverified environment variable name
 
 ## 5. Set up Python services
 
-WhiteLotus AI uses Python for backend services. The repository's service configuration and Makefiles should determine the correct dependency and startup commands.
+Nexesis uses Python for backend services. The repository's service configuration and Makefiles should determine the correct dependency and startup commands.
 
 ### 5.1 Install dependencies
 
@@ -542,7 +542,7 @@ Record optional components that were not started and integration paths that were
     <span class="wl-doc-card__icon" aria-hidden="true">⌘</span>
     <strong class="wl-doc-card__title">System Architecture</strong>
     <p class="wl-doc-card__description">
-      Explore service boundaries, component responsibilities, communication patterns, and the overall WhiteLotusAI architecture.
+      Explore service boundaries, component responsibilities, communication patterns, and the overall Nexesis architecture.
     </p>
     <a class="wl-doc-card__link" href="../architecture/overview.md">
       Explore architecture <span aria-hidden="true">→</span>

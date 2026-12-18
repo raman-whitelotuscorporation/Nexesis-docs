@@ -1,11 +1,11 @@
 ---
 title: Release Notes and Changelog
-description: Verified WhiteLotusAI releases, security updates, compatibility requirements, and the roadmap for future multi-agent orchestration.
+description: Verified Nexesis releases, security updates, compatibility requirements, and the roadmap for future multi-agent orchestration.
 ---
 
 # :material-newspaper-variant-outline: Release Notes and Changelog
 
-This document records notable WhiteLotusAI releases, including new capabilities, behavioral changes, bug fixes, security updates, compatibility requirements, and known limitations.
+This document records notable Nexesis releases, including new capabilities, behavioral changes, bug fixes, security updates, compatibility requirements, and known limitations.
 
 It also documents proposed future capabilities that may shape subsequent releases. Published release records and future roadmap items are maintained separately to distinguish verified implementation from planned development.
 
@@ -16,8 +16,8 @@ It also documents proposed future capabilities that may shape subsequent release
 
 | Field | Current policy |
 |---|---|
-| Project | WhiteLotusAI |
-| Organization | Whitelotus Corporation |
+| Project | Nexesis |
+| Organization | Nexesis |
 | Current section | Unreleased |
 | Published release records | No published release details established in this document |
 | Verification standard | Merged changes supported by implementation or test evidence |
@@ -93,13 +93,13 @@ It also documents proposed future capabilities that may shape subsequent release
 
 ## :material-telescope: Future roadmap
 
-This section describes proposed capabilities under consideration for future WhiteLotusAI releases. These items are forward-looking implementation goals, not commitments to specific release dates.
+This section describes proposed capabilities under consideration for future Nexesis releases. These items are forward-looking implementation goals, not commitments to specific release dates.
 
 Roadmap entries must remain separate from verified release notes until the relevant functionality has been implemented, reviewed, and verified.
 
 ### :material-hubspot: Multi-agent orchestration
 
-**:material-target: Objective:** Evolve WhiteLotusAI toward a modular, multi-agent architecture that coordinates specialized agents, registered tools, and conditional workflows through controlled execution paths.
+**:material-target: Objective:** Evolve Nexesis toward a modular, multi-agent architecture that coordinates specialized agents, registered tools, and conditional workflows through controlled execution paths.
 
 The intended architecture will support task decomposition, agent coordination, knowledge retrieval, conditional routing, workflow state management, observability, and human oversight while preserving existing authentication, authorization, security, and read-only integration requirements.
 
@@ -365,7 +365,7 @@ When semantic versioning is adopted for a release, use the following convention 
 | **MINOR** | Backward-compatible capabilities or functionality |
 | **PATCH** | Backward-compatible fixes and maintenance changes |
 
-For example, `1.4.2` identifies major version 1, minor version 4, and patch version 2. This is an illustrative example, not a statement that WhiteLotusAI has adopted or published that version.
+For example, `1.4.2` identifies major version 1, minor version 4, and patch version 2. This is an illustrative example, not a statement that Nexesis has adopted or published that version.
 
 Do not assign version numbers mechanically. Evaluate the impact on documented APIs, integrations, configuration, data migrations, and user workflows before deciding whether a change is breaking.
 

@@ -1,15 +1,15 @@
 ---
 title: Repository Structure
-description: A practical guide to the WhiteLotus AI repository, service boundaries, source-code ownership, configuration, testing, and deployment assets.
+description: A practical guide to the Nexesis repository, service boundaries, source-code ownership, configuration, testing, and deployment assets.
 ---
 
 # :material-file-tree: Repository Structure
 
 > **Document status:** Architecture-informed reference. Verify directory names, filenames, and implementation details against the active application checkout before treating this page as a definitive source-code inventory.
 
-This guide explains how to navigate the WhiteLotus AI codebase, identify the correct area for an engineering change, and trace functionality across service boundaries.
+This guide explains how to navigate the Nexesis codebase, identify the correct area for an engineering change, and trace functionality across service boundaries.
 
-WhiteLotus AI follows a multi-service architecture that includes a Next.js frontend, Python backend services, AI orchestration, retrieval-augmented generation (RAG), external integrations, and supporting infrastructure.
+Nexesis follows a multi-service architecture that includes a Next.js frontend, Python backend services, AI orchestration, retrieval-augmented generation (RAG), external integrations, and supporting infrastructure.
 
 !!! info "Documentation scope"
 

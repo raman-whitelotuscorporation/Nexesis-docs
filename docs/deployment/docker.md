@@ -1,11 +1,11 @@
 ---
 title: Docker Deployment
-description: Docker Compose deployment guide for WhiteLotusAI, covering local development, production orchestration, networking, health checks, security, and operational verification.
+description: Docker Compose deployment guide for Nexesis, covering local development, production orchestration, networking, health checks, security, and operational verification.
 ---
 
 # :material-docker: Docker Deployment
 
-Deploy and validate WhiteLotusAI using Docker Compose. This guide covers the inspected development and production-oriented configurations, service dependencies, network routing, persistent storage, and operational safeguards.
+Deploy and validate Nexesis using Docker Compose. This guide covers the inspected development and production-oriented configurations, service dependencies, network routing, persistent storage, and operational safeguards.
 
 !!! info "Documentation status"
 
@@ -15,7 +15,7 @@ Deploy and validate WhiteLotusAI using Docker Compose. This guide covers the ins
 
 ## 1. Deployment overview
 
-WhiteLotusAI uses Docker Compose to orchestrate application services and supporting infrastructure. The repository contains two primary Compose configurations:
+Nexesis uses Docker Compose to orchestrate application services and supporting infrastructure. The repository contains two primary Compose configurations:
 
 - `docker-compose.yaml` — local development and service orchestration.
 - `docker-compose.prod.yaml` — production-oriented orchestration, including the frontend, Nginx, and Certbot.

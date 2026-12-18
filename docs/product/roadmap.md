@@ -1,12 +1,12 @@
 ---
 title: Product Roadmap
-description: Proposed WhiteLotusAI workstreams, dependencies, acceptance criteria, and roadmap governance.
+description: Proposed Nexesis workstreams, dependencies, acceptance criteria, and roadmap governance.
 ---
 
 # :material-map-outline: Product Roadmap
 
 > **Document status:** Planning baseline; not a committed delivery schedule.  
-> **Product:** WhiteLotus AI **·** **Organization:** Whitelotus Corporation  
+> **Product:** Nexesis **·** **Organization:** Nexesis  
 > **Document owner:** Product Owner / Engineering **·** **Approval:** Pending  
 > **Roadmap verification:** Proposed workstreams require prioritization and evidence-based tracking.  
 > **Target releases:** Unplanned unless explicitly approved.
@@ -18,7 +18,7 @@ description: Proposed WhiteLotusAI workstreams, dependencies, acceptance criteri
 
 ## 1. Purpose
 
-This roadmap establishes proposed workstreams for developing, verifying, securing, and operating WhiteLotus AI. It communicates intended outcomes, dependencies, and acceptance criteria without implying that work has been approved, scheduled, implemented, or released.
+This roadmap establishes proposed workstreams for developing, verifying, securing, and operating Nexesis. It communicates intended outcomes, dependencies, and acceptance criteria without implying that work has been approved, scheduled, implemented, or released.
 
 A roadmap item becomes a delivery commitment only after its priority, owner, dependencies, acceptance criteria, and target release have been reviewed and approved.
 
@@ -423,7 +423,7 @@ Update roadmap status only when the relevant decision or evidence exists. Link m
     <span class="wl-doc-card__icon" aria-hidden="true">◎</span>
     <strong class="wl-doc-card__title">Product overview</strong>
     <p class="wl-doc-card__description">
-      Understand WhiteLotusAI's product vision, core capabilities, intended use cases, and overall scope.
+      Understand Nexesis's product vision, core capabilities, intended use cases, and overall scope.
     </p>
     <a class="wl-doc-card__link" href="overview.md">
       Explore product overview <span aria-hidden="true">→</span>

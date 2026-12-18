@@ -1,11 +1,11 @@
 ---
 title: Backup and Recovery
-description: Backup governance, data protection, restoration procedures, and disaster recovery validation for WhiteLotusAI.
+description: Backup governance, data protection, restoration procedures, and disaster recovery validation for Nexesis.
 ---
 
 # :material-backup-restore: Backup and Recovery
 
-This document defines the backup, restoration, and recovery practices required to protect WhiteLotusAI's persistent data and restore services following data loss, corruption, infrastructure failure, or a security incident.
+This document defines the backup, restoration, and recovery practices required to protect Nexesis's persistent data and restore services following data loss, corruption, infrastructure failure, or a security incident.
 
 !!! warning "Operational status"
     **Status:** Policy and procedure template. Backup schedules, storage locations, retention policies, automated jobs, and successful restoration tests must be independently verified before they are considered operational.
@@ -200,7 +200,7 @@ flowchart TD
 
 ## 5. Database-Specific Considerations
 
-WhiteLotusAI's documented architecture uses PostgreSQL with pgvector. Verify the actual deployed database, extensions, schema, and storage arrangement before selecting a recovery command.
+Nexesis's documented architecture uses PostgreSQL with pgvector. Verify the actual deployed database, extensions, schema, and storage arrangement before selecting a recovery command.
 
 ### :material-database-check-outline: PostgreSQL Recovery Planning
 

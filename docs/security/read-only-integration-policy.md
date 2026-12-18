@@ -1,11 +1,11 @@
 ---
 title: Read-Only Integration Security Policy
-description: Security requirements, enforcement controls, OAuth least privilege, and verification criteria for read-only integrations in WhiteLotusAI.
+description: Security requirements, enforcement controls, OAuth least privilege, and verification criteria for read-only integrations in Nexesis.
 ---
 
 # :material-file-certificate: Read-Only Integration Security Policy
 
-This policy defines the security boundary for read-only integrations in WhiteLotusAI. It establishes which provider operations may be executed, where enforcement must occur, how user and connection isolation must be maintained, and what evidence is required before release.
+This policy defines the security boundary for read-only integrations in Nexesis. It establishes which provider operations may be executed, where enforcement must occur, how user and connection isolation must be maintained, and what evidence is required before release.
 
 > **Policy status:** Security requirements baseline  
 > **Applies to:** Gmail, Google Calendar, Microsoft Teams, Jira, Google Drive, and Slack  
@@ -13,7 +13,7 @@ This policy defines the security boundary for read-only integrations in WhiteLot
 > **Verification requirement:** Source review and automated tests
 
 !!! danger "Core security requirement"
-    WhiteLotusAI must not create, send, update, delete, share, or otherwise modify external provider data while operating in read-only mode.
+    Nexesis must not create, send, update, delete, share, or otherwise modify external provider data while operating in read-only mode.
 
     Write operations must be rejected at the server-side execution boundary, regardless of the user's request, AI-generated tool arguments, confirmation state, frontend controls, or execution path.
 
@@ -24,7 +24,7 @@ This policy defines the security boundary for read-only integrations in WhiteLot
 
 ## 1. Purpose and scope
 
-WhiteLotusAI connects AI-assisted workflows to external services that may contain confidential messages, calendar events, files, issues, and collaboration data.
+Nexesis connects AI-assisted workflows to external services that may contain confidential messages, calendar events, files, issues, and collaboration data.
 
 Read-only access is intended to let an authenticated user retrieve and inspect information they are authorized to access without allowing the application to change the state of connected services.
 
@@ -249,7 +249,7 @@ Where practical, centralize operation-policy evaluation to reduce inconsistent c
 
 ### 6.1 Illustrative enforcement pattern
 
-The following Python example demonstrates the intended fail-closed behavior. It is a reference pattern, not a claim that these names or functions exist in the current WhiteLotusAI source.
+The following Python example demonstrates the intended fail-closed behavior. It is a reference pattern, not a claim that these names or functions exist in the current Nexesis source.
 
 ```python
 from collections.abc import Awaitable, Callable

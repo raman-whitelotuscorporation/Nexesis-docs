@@ -1,11 +1,11 @@
 ---
 title: Test Cases and Regression Matrix
-description: WhiteLotusAI functional, security, integration, AI orchestration, and release regression test catalogue.
+description: Nexesis functional, security, integration, AI orchestration, and release regression test catalogue.
 ---
 
 # :material-grid: Test Cases and Regression Matrix
 
-This document defines the core regression scenarios used to evaluate the correctness, security, reliability, and operational behavior of WhiteLotusAI.
+This document defines the core regression scenarios used to evaluate the correctness, security, reliability, and operational behavior of Nexesis.
 
 The catalogue provides a consistent reference for designing automated tests, conducting manual verification, investigating defects, and assessing release readiness.
 
@@ -104,7 +104,7 @@ The following scenarios are the baseline regression catalogue. They must be mapp
 
 ## 5. Integration-specific regression tests
 
-WhiteLotusAI's initial integration scope is read-only. The following baseline applies independently to Gmail, Google Calendar, Microsoft Teams, Jira, Google Drive, and Slack.
+Nexesis's initial integration scope is read-only. The following baseline applies independently to Gmail, Google Calendar, Microsoft Teams, Jira, Google Drive, and Slack.
 
 | ID | Test category | Coverage requirement |
 |---|---|---|

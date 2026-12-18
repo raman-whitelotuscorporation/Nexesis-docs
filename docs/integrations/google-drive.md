@@ -1,11 +1,11 @@
 ---
 title: Google Drive Integration
-description: Architecture, OAuth configuration, search capabilities, security controls, and read-only release requirements for the WhiteLotusAI Google Drive integration.
+description: Architecture, OAuth configuration, search capabilities, security controls, and read-only release requirements for the Nexesis Google Drive integration.
 ---
 
 # :material-google-drive: Google Drive Integration
 
-The Google Drive integration enables WhiteLotusAI to discover files, search indexed content, retrieve file metadata, and inspect sharing information through the authenticated user's Google Drive connection.
+The Google Drive integration enables Nexesis to discover files, search indexed content, retrieve file metadata, and inspect sharing information through the authenticated user's Google Drive connection.
 
 !!! warning "Release status: Read-only enforcement required"
 
@@ -37,7 +37,7 @@ The intended initial release is **read-only**. It must not create, edit, move, c
 | Folder listing | Discover Drive folders | Enforce access boundaries |
 | Permission inspection | Retrieve sharing and permission information | Avoid exposing unnecessary personal information |
 
-The current implementation primarily retrieves file listings and metadata. Searching `fullText` can find content indexed by Google Drive, but it does not establish that WhiteLotusAI downloads or returns the complete contents of a document.
+The current implementation primarily retrieves file listings and metadata. Searching `fullText` can find content indexed by Google Drive, but it does not establish that Nexesis downloads or returns the complete contents of a document.
 
 !!! note "File search is not document extraction"
 

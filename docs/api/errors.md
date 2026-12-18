@@ -1,11 +1,11 @@
 ---
 title: API Error Handling
-description: Error categories, response documentation standards, troubleshooting procedures, and verification requirements for WhiteLotusAI APIs.
+description: Error categories, response documentation standards, troubleshooting procedures, and verification requirements for Nexesis APIs.
 ---
 
 # :material-alert-circle-outline: API Error Handling
 
-Understand, investigate, and document failures across the WhiteLotusAI API gateway, application services, and external integrations.
+Understand, investigate, and document failures across the Nexesis API gateway, application services, and external integrations.
 
 !!! info "Documentation status"
 
@@ -24,7 +24,7 @@ API failures can originate at different layers. Identifying the source helps det
 flowchart TD
     REQUEST(["Incoming\n API Request"])
 
-    subgraph APP["WhiteLotusAI Application"]
+    subgraph APP["Nexesis Application"]
         GATEWAY["REST API\n Gateway"]
         VALIDATE["Request\n Validation"]
         AUTH["Authentication\n and\n Authorization"]
@@ -133,7 +133,7 @@ The gateway declares `404` response documentation, but individual routes and ser
 
 ### 2.5 Integration-provider errors
 
-WhiteLotusAI integrations may depend on external systems such as Google services, Atlassian Jira, Slack, and Microsoft Graph.
+Nexesis integrations may depend on external systems such as Google services, Atlassian Jira, Slack, and Microsoft Graph.
 
 | Failure category | Investigation focus |
 |---|---|
@@ -147,7 +147,7 @@ WhiteLotusAI integrations may depend on external systems such as Google services
 
 These are possible failure categories, not claims that every category is currently handled consistently.
 
-Document how each integration translates provider failures into WhiteLotusAI responses. Where behaviour is undefined or unverified, record an open finding.
+Document how each integration translates provider failures into Nexesis responses. Where behaviour is undefined or unverified, record an open finding.
 
 ### 2.6 Internal-service errors
 
@@ -205,7 +205,7 @@ Use the following as a **template**, replacing the placeholders with a response 
 }
 ```
 
-> **Important:** This JSON is illustrative, not a claim about WhiteLotusAI's current response schema. Do not publish it as an API contract until the implementation has been verified.
+> **Important:** This JSON is illustrative, not a claim about Nexesis's current response schema. Do not publish it as an API contract until the implementation has been verified.
 
 For every documented response, capture the endpoint, HTTP method, observed status, response body, and relevant evidence.
 
@@ -341,7 +341,7 @@ Close a finding only when the relevant implementation, automated tests, or runti
     <span class="wl-doc-card__icon" aria-hidden="true">◇</span>
     <strong class="wl-doc-card__title">Security Overview</strong>
     <p class="wl-doc-card__description">
-      Security responsibilities, protection mechanisms, and controls across the WhiteLotusAI platform.
+      Security responsibilities, protection mechanisms, and controls across the Nexesis platform.
     </p>
     <a class="wl-doc-card__link" href="../security/overview.md">
       Explore Security Overview <span aria-hidden="true">→</span>

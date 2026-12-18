@@ -1,7 +1,7 @@
 [project]
-site_name = "WhiteLotusAI Documentation"
-site_description = "Official product and engineering documentation for WhiteLotusAI"
-site_author = "WhiteLotusAI Engineering"
+site_name = "Nexesis Documentation"
+site_description = "Official product and engineering documentation for Nexesis"
+site_author = "Nexesis Engineering"
 site_url = "https://54.81.1.130.nip.io/docs/"
 docs_dir = "docs"
 site_dir = "site"
@@ -90,8 +90,8 @@ nav = [
 [project.theme]
 variant = "classic"
 language = "en"
-logo = "assets/whitelotusai-favicon.png"
-favicon = "assets/whitelotusai-favicon.ico"
+logo = "assets/client-logo.webp"
+favicon = "assets/client-logo.webp"
 
 features = [
   "navigation.instant",

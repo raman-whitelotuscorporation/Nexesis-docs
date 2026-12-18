@@ -1,13 +1,13 @@
 ---
 title: Data Flow Architecture
-description: Source-inspected specification of WhiteLotusAI request routing, RabbitMQ messaging, application services, RAG processing, OAuth persistence, and data-handling boundaries.
+description: Source-inspected specification of Nexesis request routing, RabbitMQ messaging, application services, RAG processing, OAuth persistence, and data-handling boundaries.
 ---
 
-# :material-swap-horizontal-bold: WhiteLotusAI — Data Flow Architecture
+# :material-swap-horizontal-bold: Nexesis — Data Flow Architecture
 
 > **Document type:** Technical Architecture Specification  
-> **Product:** WhiteLotus AI  
-> **Organization:** Whitelotus Corporation  
+> **Product:** Nexesis  
+> **Organization:** Nexesis  
 > **Product stage:** Beta  
 > **Status:** Initial source-inspected baseline  
 > **Audience:** Engineering, QA, DevOps, Security, and Technical Stakeholders
@@ -16,7 +16,7 @@ description: Source-inspected specification of WhiteLotusAI request routing, Rab
 
 ## 1. Purpose
 
-This document describes how requests, messages, and application data move through WhiteLotusAI's frontend, REST API gateway, application services, RabbitMQ workers, and supporting infrastructure.
+This document describes how requests, messages, and application data move through Nexesis's frontend, REST API gateway, application services, RabbitMQ workers, and supporting infrastructure.
 
 It establishes a shared reference for understanding service boundaries, communication patterns, request/reply processing, retrieval-augmented generation (RAG), integration workflows, and data-handling requirements.
 
@@ -57,7 +57,7 @@ The following areas are covered:
 
 ## 3. High-Level Data Flow
 
-WhiteLotusAI uses HTTP for client-facing and selected internal API communication, while RabbitMQ supports asynchronous message delivery and request/reply operations.
+Nexesis uses HTTP for client-facing and selected internal API communication, while RabbitMQ supports asynchronous message delivery and request/reply operations.
 
 At a high level:
 
@@ -734,7 +734,7 @@ Do not store credentials or raw sensitive payloads in the verification record.
     <span class="wl-doc-card__icon" aria-hidden="true">⌘</span>
     <strong class="wl-doc-card__title">Architecture Overview</strong>
     <p class="wl-doc-card__description">
-      Understand the system context, architectural components, service relationships, and overall structure of WhiteLotusAI.
+      Understand the system context, architectural components, service relationships, and overall structure of Nexesis.
     </p>
     <a class="wl-doc-card__link" href="overview.md">
       Explore architecture <span aria-hidden="true">→</span>

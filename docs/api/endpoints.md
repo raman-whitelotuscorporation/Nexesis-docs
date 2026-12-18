@@ -1,13 +1,13 @@
 ---
 title: API Endpoint Inventory
-description: Source-derived inventory of WhiteLotusAI gateway, chat, integrations, webhook, OAuth, and MCP endpoints.
+description: Source-derived inventory of Nexesis gateway, chat, integrations, webhook, OAuth, and MCP endpoints.
 ---
 
 # :material-link-variant: API Endpoint Inventory
 
 > **Document status:** Source-derived inventory · Runtime verification pending
 
-This document provides a consolidated inventory of HTTP endpoints identified in the WhiteLotusAI source repository. It records route paths, HTTP methods, service ownership, and operational considerations to support API discovery, engineering work, and security reviews.
+This document provides a consolidated inventory of HTTP endpoints identified in the Nexesis source repository. It records route paths, HTTP methods, service ownership, and operational considerations to support API discovery, engineering work, and security reviews.
 
 !!! info "Scope and limitations"
 
@@ -528,7 +528,7 @@ This classification is a preliminary assessment based on route names and HTTP me
 
 !!! danger "Read-only policy is a server-side requirement"
 
-    If WhiteLotusAI is configured for read-only integrations, the restriction must be enforced server-side across every relevant route, tool registry entry, internal dispatch path, and alternate entry point.
+    If Nexesis is configured for read-only integrations, the restriction must be enforced server-side across every relevant route, tool registry entry, internal dispatch path, and alternate entry point.
 
     Hiding write actions in the frontend or relying on an AI model to avoid them is insufficient. This inventory does not claim that the listed write-capable routes are disabled.
 
@@ -630,7 +630,7 @@ Use the following resources for additional details on API architecture, endpoint
     <span class="wl-doc-card__icon" aria-hidden="true">◇</span>
     <strong class="wl-doc-card__title">Architecture Overview</strong>
     <p class="wl-doc-card__description">
-      WhiteLotusAI service boundaries, gateway communication, downstream services, and overall system architecture.
+      Nexesis service boundaries, gateway communication, downstream services, and overall system architecture.
     </p>
     <a class="wl-doc-card__link" href="../architecture/overview.md">
       Explore Architecture Overview <span aria-hidden="true">→</span>

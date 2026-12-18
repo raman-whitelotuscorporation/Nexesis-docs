@@ -1,6 +1,6 @@
 ---
 title: Change Management
-description: Change classification, review requirements, release controls, rollback planning, and auditability for WhiteLotusAI.
+description: Change classification, review requirements, release controls, rollback planning, and auditability for Nexesis.
 ---
 
 # :material-swap-horizontal-bold: Change Management
@@ -10,7 +10,7 @@ description: Change classification, review requirements, release controls, rollb
 
 ## 1. Purpose
 
-This document establishes a consistent process for proposing, implementing, reviewing, testing, releasing, and auditing changes to WhiteLotusAI.
+This document establishes a consistent process for proposing, implementing, reviewing, testing, releasing, and auditing changes to Nexesis.
 
 The objective is to reduce regression risk, preserve security and privacy guarantees, maintain compatibility, and ensure that every material change has a traceable rationale and verification outcome.
 

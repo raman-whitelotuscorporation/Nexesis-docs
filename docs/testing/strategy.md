@@ -1,11 +1,11 @@
 ---
 title: Quality Assurance and Testing Strategy
-description: Testing standards, AI workflow validation, integration safety, security assurance, and release acceptance criteria for WhiteLotusAI.
+description: Testing standards, AI workflow validation, integration safety, security assurance, and release acceptance criteria for Nexesis.
 ---
 
 # :material-certificate-outline: Quality Assurance & Testing Strategy
 
-This document defines the quality assurance (QA) strategy for **WhiteLotusAI**, covering application functionality, AI orchestration, external integrations, security controls, and deployment readiness.
+This document defines the quality assurance (QA) strategy for **Nexesis**, covering application functionality, AI orchestration, external integrations, security controls, and deployment readiness.
 
 The objective is to establish a repeatable, evidence-based testing process that detects defects early, protects connected resources, and provides confidence in the behavior of each release.
 
@@ -105,7 +105,7 @@ flowchart LR
 
 ## 4. AI orchestration testing
 
-AI workflows require testing beyond conventional request-response validation. WhiteLotusAI must distinguish deterministic application rules from probabilistic model behavior.
+AI workflows require testing beyond conventional request-response validation. Nexesis must distinguish deterministic application rules from probabilistic model behavior.
 
 ### 4.1 Required AI test scenarios
 
@@ -159,7 +159,7 @@ Use deterministic tests for application rules and controlled evaluation for mode
 
 ## 5. Integration testing and external services
 
-WhiteLotusAI integrates with external services that may contain confidential business information. Integration tests must validate both provider behavior and the application's authorization boundaries.
+Nexesis integrates with external services that may contain confidential business information. Integration tests must validate both provider behavior and the application's authorization boundaries.
 
 ### 5.1 Integration test requirements
 
@@ -358,7 +358,7 @@ Where numerical targets are required, establish explicit baselines and approved 
 
 ## 12. Continuous improvement
 
-Review the strategy as WhiteLotusAI evolves. Update test coverage and acceptance criteria when introducing new services, integrations, AI workflows, security controls, or deployment mechanisms.
+Review the strategy as Nexesis evolves. Update test coverage and acceptance criteria when introducing new services, integrations, AI workflows, security controls, or deployment mechanisms.
 
 Use test failures, production incidents, security reviews, and defect trends to identify missing coverage. Prioritize improvements according to user impact, likelihood of failure, and potential security consequences.
 

@@ -1,14 +1,14 @@
 ---
 title: Product and System Requirements
-description: Approved-scope baseline for WhiteLotusAI functional, non-functional, security, testing, and release requirements.
+description: Approved-scope baseline for Nexesis functional, non-functional, security, testing, and release requirements.
 ---
 
 # :material-clipboard-list: Product and System Requirements
 
 > **Document status:** Baseline requirements for review and approval. These requirements describe intended product behavior; they do not certify that the current implementation satisfies them.
 >
-> **Product:** WhiteLotus AI  
-> **Organization:** Whitelotus Corporation  
+> **Product:** Nexesis  
+> **Organization:** Nexesis  
 > **Document owner:** Product Owner / Engineering  
 > **Approval status:** Pending  
 > **Verification status:** Not fully verified  
@@ -21,7 +21,7 @@ description: Approved-scope baseline for WhiteLotusAI functional, non-functional
 
 ## 1. Purpose
 
-This document defines the functional, non-functional, security, verification, and operational requirements for WhiteLotus AI.
+This document defines the functional, non-functional, security, verification, and operational requirements for Nexesis.
 
 Requirements provide a shared reference for product development, implementation reviews, testing, security assessment, and release decisions. Every requirement must have a unique identifier, a defined acceptance criterion, and traceable verification evidence before it can be considered satisfied.
 
@@ -38,7 +38,7 @@ The presence of a requirement in this document does not imply that it is impleme
 
 ### 2.1 Product objectives
 
-WhiteLotus AI is intended to provide an AI-assisted workspace where users can interact with enterprise information, query connected services, and retrieve answers from authorized organizational documents.
+Nexesis is intended to provide an AI-assisted workspace where users can interact with enterprise information, query connected services, and retrieve answers from authorized organizational documents.
 
 The initial product scope includes:
 
@@ -247,7 +247,7 @@ For each approved measurable target, record:
 - Approval date and review date.
 
 ??? info "Example of a measurable non-functional target"
-    The following is a **template only**, not an approved WhiteLotusAI target. Replace the placeholders with values formally agreed by the responsible owners.
+    The following is a **template only**, not an approved Nexesis target. Replace the placeholders with values formally agreed by the responsible owners.
 
     ```yaml
     requirement_id: NFR-003

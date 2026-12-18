@@ -1,9 +1,9 @@
 ---
 title: Architecture Overview
-description: High-level architecture, service responsibilities, communication patterns, and verification requirements for WhiteLotusAI.
+description: High-level architecture, service responsibilities, communication patterns, and verification requirements for Nexesis.
 ---
 
-# :material-office-building-cog: WhiteLotusAI — Architecture Overview
+# :material-office-building-cog: Nexesis — Architecture Overview
 
 > **Document type:** Technical Architecture  
 > **Product stage:** Beta  
@@ -12,13 +12,13 @@ description: High-level architecture, service responsibilities, communication pa
 
 !!! info "Document scope"
 
-    This document describes the architecture observed in the WhiteLotusAI source repository. It distinguishes inspected implementation details from interfaces and behaviors that still require verification.
+    This document describes the architecture observed in the Nexesis source repository. It distinguishes inspected implementation details from interfaces and behaviors that still require verification.
 
     It is an architectural reference, not a declaration that every component, integration, or deployment path is production-ready.
 
 ## 1. Purpose and Scope
 
-WhiteLotusAI uses a multi-service architecture designed to separate the user interface, API access, conversational processing, integrations, asynchronous workers, and supporting infrastructure.
+Nexesis uses a multi-service architecture designed to separate the user interface, API access, conversational processing, integrations, asynchronous workers, and supporting infrastructure.
 
 This document establishes a shared understanding of:
 
@@ -260,7 +260,7 @@ The shared model and worker implementations establish request/reply correlation 
 
 ### 5.3 Hybrid communication
 
-WhiteLotusAI is neither exclusively HTTP-based nor exclusively message-based. Components can expose HTTP interfaces while also participating in message-driven processing.
+Nexesis is neither exclusively HTTP-based nor exclusively message-based. Components can expose HTTP interfaces while also participating in message-driven processing.
 
 Each documented interface should specify the following:
 
@@ -368,7 +368,7 @@ This record supplements the overview; it does not replace detailed test reports 
     <span class="wl-doc-card__icon" aria-hidden="true">◎</span>
     <strong class="wl-doc-card__title">Product overview</strong>
     <p class="wl-doc-card__description">
-      Understand WhiteLotusAI's product vision, core capabilities, intended use cases, and overall scope.
+      Understand Nexesis's product vision, core capabilities, intended use cases, and overall scope.
     </p>
     <a class="wl-doc-card__link" href="../product/overview.md">
       Explore product overview <span aria-hidden="true">→</span>

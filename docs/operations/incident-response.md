@@ -1,6 +1,6 @@
 ---
 title: Incident Response
-description: Operational procedures for detecting, containing, investigating, and recovering from WhiteLotusAI security incidents and service disruptions.
+description: Operational procedures for detecting, containing, investigating, and recovering from Nexesis security incidents and service disruptions.
 tags:
   - operations
   - incident-response
@@ -14,7 +14,7 @@ tags:
 
 ## 1. Purpose and objectives
 
-This runbook establishes a consistent process for identifying, assessing, containing, investigating, and resolving incidents affecting WhiteLotusAI.
+This runbook establishes a consistent process for identifying, assessing, containing, investigating, and resolving incidents affecting Nexesis.
 
 The objectives are to:
 
@@ -237,7 +237,7 @@ Prepare a blameless post-incident review that explains system conditions and con
 
 ## 7. AI and integration-specific incidents
 
-WhiteLotusAI combines AI-generated decisions with authenticated enterprise data and connected-provider capabilities. Treat failures at the tool authorization boundary as security-relevant, even when the model's response appears normal.
+Nexesis combines AI-generated decisions with authenticated enterprise data and connected-provider capabilities. Treat failures at the tool authorization boundary as security-relevant, even when the model's response appears normal.
 
 | Scenario | Immediate response | Required follow-up |
 |---|---|---|

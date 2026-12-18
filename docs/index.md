@@ -1,15 +1,15 @@
 ---
-title: WhiteLotusAI Documentation
-description: Official product, architecture, engineering, security, API, integration, deployment, and operations documentation for WhiteLotusAI.
+title: Nexesis Documentation
+description: Official product, architecture, engineering, security, API, integration, deployment, and operations documentation for Nexesis.
 ---
 
-# WhiteLotusAI
+# Nexesis
 
 ## :material-book-open-page-variant: Official Product & Engineering Documentation
 
 **Product clarity. Engineering precision. Operational confidence.**
 
-WhiteLotusAI's documentation portal is the central technical reference for understanding, developing, validating, securing, deploying, and maintaining the WhiteLotusAI platform.
+Nexesis's documentation portal is the central technical reference for understanding, developing, validating, securing, deploying, and maintaining the platform.
 
 It brings together product requirements, architectural documentation, engineering standards, API references, integration guides, security practices, quality assurance procedures, and operational guidance in one structured knowledge base.
 
@@ -20,7 +20,7 @@ The objective is straightforward: establish a dependable, navigable, and verifia
 
     ---
 
-    Explore product features, capabilities, and the purpose of WhiteLotusAI.
+    Explore product features, capabilities, and the purpose of Nexesis.
 
 -   [:material-office-building-cog: **System Architecture**](architecture/overview.md)
 
@@ -34,7 +34,7 @@ The objective is straightforward: establish a dependable, navigable, and verifia
 
 !!! info "Documentation Status — Initial Baseline"
 
-    This documentation set establishes the initial product and engineering reference for WhiteLotusAI. Implementation-specific statements, supported capabilities, configuration requirements, and operational procedures must be validated against the current source repository, relevant tests, approved requirements, deployment configuration, and observed system behavior.
+    This documentation set establishes the initial product and engineering reference for Nexesis. Implementation-specific statements, supported capabilities, configuration requirements, and operational procedures must be validated against the current source repository, relevant tests, approved requirements, deployment configuration, and observed system behavior.
 
 ## 1. Documentation at a Glance
 
@@ -132,7 +132,7 @@ The documentation program supports the following objectives.
 
 ## 4. Engineering Principles
 
-WhiteLotusAI documentation follows principles that prioritize correctness, reproducibility, security, and long-term maintainability.
+Nexesis documentation follows principles that prioritize correctness, reproducibility, security, and long-term maintainability.
 
 ### 4.1 Accuracy Over Assumption
 
@@ -176,7 +176,7 @@ Prioritize logical navigation, searchable terminology, actionable instructions, 
 
 ## 5. Technical Authority and Evidence
 
-WhiteLotusAI documentation consolidates technical knowledge; it does not replace the underlying evidence.
+Nexesis documentation consolidates technical knowledge; it does not replace the underlying evidence.
 
 | Evidence Source                                      | What It Can Establish                                                       | Important Limitation                                              |
 | ---------------------------------------------------- | --------------------------------------------------------------------------- | ----------------------------------------------------------------- |
@@ -305,8 +305,8 @@ The following table records the current baseline and identifies governance detai
 
 | Field                       | Value                                                 |
 | --------------------------- | ----------------------------------------------------- |
-| **Product**                 | WhiteLotusAI                                          |
-| **Organization**            | Whitelotus Corporation                                |
+| **Product**                 | Nexesis                         |
+| **Organization**            | Enterprise Intelligence                               |
 | **Documentation Type**      | Official Product & Engineering Reference              |
 | **Documentation Framework** | Zensical                                              |
 | **Documentation Status**    | Initial Baseline                                      |
@@ -323,7 +323,7 @@ The following table records the current baseline and identifies governance detai
 
 ## 11. Documentation Commitment
 
-WhiteLotusAI documentation is intended to remain a dependable engineering asset throughout the product lifecycle.
+Nexesis documentation is intended to remain a dependable engineering asset throughout the product lifecycle.
 
 Every substantive update should strengthen one or more of the following:
 
@@ -337,10 +337,10 @@ Every substantive update should strengthen one or more of the following:
 
 !!! success "Long-Term Objective"
 
-    Establish a coherent, navigable, version-aligned documentation system that enables stakeholders to understand WhiteLotusAI, work with its implementation, validate its behavior, and maintain it responsibly.
+    Establish a coherent, navigable, version-aligned documentation system that enables stakeholders to understand Nexesis, work with its implementation, validate its behavior, and maintain it responsibly.
 
 ---
 
-**WhiteLotusAI — documented with precision, maintained with discipline, and engineered for continuous improvement.**
+**Nexesis — documented with precision, maintained with discipline, and engineered for continuous improvement.**
 
 [^1]: Documentation statements should be interpreted within the scope of their supporting evidence, applicable product version, and documented verification conditions.

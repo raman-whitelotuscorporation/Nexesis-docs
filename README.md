@@ -1,10 +1,10 @@
-# WhiteLotusAI Documentation
+# Nexesis Documentation
 
-Official documentation repository for the WhiteLotusAI project. 
+Official documentation repository for the Nexesis project. 
 
 ## Purpose
 
-This repository maintains the product, engineering, architecture, API, integration, security, testing, deployment, and operational documentation associated with WhiteLotusAI.
+This repository maintains the product, engineering, architecture, API, integration, security, testing, deployment, and operational documentation associated with Nexesis.
 
 The documentation is intended for developers, QA engineers, DevOps engineers, technical leads, product stakeholders, and future maintainers.
 
@@ -77,4 +77,4 @@ The generated website is placed in the `site/` directory.
 
 ## Documentation status
 
-The repository structure is a proposed baseline. Each page must be validated against the current WhiteLotusAI implementation before it is considered authoritative.
+The repository structure is a proposed baseline. Each page must be validated against the current Nexesis implementation before it is considered authoritative.

@@ -1,11 +1,11 @@
 ---
 title: Security Overview
-description: WhiteLotusAI security objectives, trust boundaries, read-only integration requirements, credential protection, and verification criteria.
+description: Nexesis security objectives, trust boundaries, read-only integration requirements, credential protection, and verification criteria.
 ---
 
 # :material-shield-home: Security Overview
 
-WhiteLotusAI combines AI orchestration with enterprise integrations that may access confidential emails, documents, calendar events, issues, and collaboration data. Security must therefore be enforced by trusted application components rather than delegated to the AI model or frontend.
+Nexesis combines AI orchestration with enterprise integrations that may access confidential emails, documents, calendar events, issues, and collaboration data. Security must therefore be enforced by trusted application components rather than delegated to the AI model or frontend.
 
 !!! info "Document status"
 
@@ -21,7 +21,7 @@ WhiteLotusAI combines AI orchestration with enterprise integrations that may acc
 
 ## 1. Purpose
 
-This document establishes the security objectives, trust boundaries, and verification expectations for WhiteLotusAI. It serves as the entry point for the detailed security policies and threat analysis maintained in this documentation.
+This document establishes the security objectives, trust boundaries, and verification expectations for Nexesis. It serves as the entry point for the detailed security policies and threat analysis maintained in this documentation.
 
 The security baseline is intended to guide implementation, code review, testing, deployment, and release-readiness decisions.
 
@@ -58,7 +58,7 @@ The security baseline is intended to guide implementation, code review, testing,
 
 ## 2. Security objectives
 
-WhiteLotusAI security engineering must prioritize the following objectives.
+Nexesis security engineering must prioritize the following objectives.
 
 | Objective | Required outcome |
 |---|---|
@@ -459,4 +459,4 @@ Explore the following resources for additional context on security architecture,
   </div>
 </div>
 
-*Security baseline for WhiteLotusAI. Implementation and runtime verification remain subject to evidence-based review.*
+*Security baseline for Nexesis. Implementation and runtime verification remain subject to evidence-based review.*

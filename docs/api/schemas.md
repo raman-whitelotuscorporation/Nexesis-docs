@@ -1,11 +1,11 @@
 ---
 title: API Request and Response Schemas
-description: Source-derived reference for WhiteLotusAI gateway request models, response models, validation rules, and open API contract findings.
+description: Source-derived reference for Nexesis gateway request models, response models, validation rules, and open API contract findings.
 ---
 
 # :material-code-json: API Request and Response Schemas
 
-This reference documents the request and response models defined in the WhiteLotusAI REST API gateway. It covers authentication, profile management, sessions, chat, and retrieval-augmented generation (RAG), including field constraints, defaults, and outstanding contract-verification work.
+This reference documents the request and response models defined in the Nexesis REST API gateway. It covers authentication, profile management, sessions, chat, and retrieval-augmented generation (RAG), including field constraints, defaults, and outstanding contract-verification work.
 
 !!! info "Documentation status"
     This page is a **source-derived schema reference**. Model definitions establish expected data shapes, but they do not prove that every endpoint returns the declared response model or that every contract has been verified at runtime.

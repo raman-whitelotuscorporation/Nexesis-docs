@@ -1,6 +1,6 @@
 ---
 title: Release Readiness Checklist
-description: Evidence-based release validation checklist for WhiteLotusAI, covering quality, security, integrations, deployment, and operational acceptance.
+description: Evidence-based release validation checklist for Nexesis, covering quality, security, integrations, deployment, and operational acceptance.
 tags:
   - deployment
   - release-management
@@ -12,7 +12,7 @@ tags:
 
 > **Document status:** Release governance template. This document does not certify any release or imply that the listed checks have been executed.
 
-Use this checklist to evaluate whether a WhiteLotusAI release candidate is ready for deployment. Each mandatory acceptance criterion must be supported by appropriate evidence, and unresolved risks must be explicitly reviewed before a release decision is recorded.
+Use this checklist to evaluate whether a Nexesis release candidate is ready for deployment. Each mandatory acceptance criterion must be supported by appropriate evidence, and unresolved risks must be explicitly reviewed before a release decision is recorded.
 
 !!! info "Release principle"
     A release is ready only when the required checks have been executed, the results have been reviewed, and the designated approvers have accepted the outcome. An unchecked item is not evidence of success.

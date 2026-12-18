@@ -1,11 +1,11 @@
 ---
 title: Documentation Standards and Governance
-description: Writing conventions, technical accuracy, ownership, review requirements, and quality controls for WhiteLotusAI documentation.
+description: Writing conventions, technical accuracy, ownership, review requirements, and quality controls for Nexesis documentation.
 ---
 
 # :material-file-document-check-outline: Documentation Standards and Governance
 
-This standard defines how WhiteLotusAI documentation is written, reviewed, validated, and maintained. It establishes a consistent approach to technical accuracy, security, usability, and long-term maintainability across the documentation site.
+This standard defines how Nexesis documentation is written, reviewed, validated, and maintained. It establishes a consistent approach to technical accuracy, security, usability, and long-term maintainability across the documentation site.
 
 Documentation is part of the engineering lifecycle. It must describe the current implementation accurately, distinguish verified behavior from planned capabilities, and provide sufficient evidence for important technical claims.
 
@@ -107,7 +107,7 @@ For example:
 ```yaml
 ---
 title: API Authentication
-description: Authentication requirements and token-handling behavior for the WhiteLotusAI API.
+description: Authentication requirements and token-handling behavior for the Nexesis API.
 ---
 ```
 

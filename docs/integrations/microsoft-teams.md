@@ -1,6 +1,6 @@
 ---
 title: Microsoft Teams Integration
-description: Implementation status, Microsoft Graph operations, OAuth security, read-only controls, testing, and release readiness for the WhiteLotusAI Teams integration.
+description: Implementation status, Microsoft Graph operations, OAuth security, read-only controls, testing, and release readiness for the Nexesis Teams integration.
 tags:
   - integrations
   - microsoft-teams
@@ -41,7 +41,7 @@ This page documents the implementation represented in the source repository. **S
 
 ## 1. Purpose
 
-The Microsoft Teams integration is intended to let WhiteLotusAI retrieve authorized Microsoft 365 and Teams information.
+The Microsoft Teams integration is intended to let Nexesis retrieve authorized Microsoft 365 and Teams information.
 
 The current source defines tools for:
 
@@ -122,11 +122,11 @@ The principal source files are:
 
 The intended user-facing flow is:
 
-1. The user authenticates with WhiteLotusAI.
+1. The user authenticates with Nexesis.
 
 2. The user connects Microsoft Teams through the Microsoft identity platform.
 
-3. The OAuth callback stores the resulting credentials against the correct WhiteLotusAI user.
+3. The OAuth callback stores the resulting credentials against the correct Nexesis user.
 
 4. The chat service selects an approved Teams tool.
 
@@ -142,7 +142,7 @@ The current implementation contains both a chat-side Graph client and an integra
 
 ```mermaid
 flowchart TD
-    U["User request"] --> AUTH["WhiteLotusAI\n authentication"]
+    U["User request"] --> AUTH["Nexesis\n authentication"]
     AUTH --> O["Chat\n orchestrator"]
     O --> P{"Approved\n read tool?"}
     P -- "No" --> DENY["Reject request"]
@@ -238,7 +238,7 @@ The integration settings include:
 | `TEAMS_CLIENT_SECRET` | Client secret used in the authorization-code exchange and refresh flow |
 | `TEAMS_TENANT_ID`     | Configured tenant identifier                                           |
 | `TEAMS_REDIRECT_URI`  | Registered OAuth callback URI                                          |
-| `JWT_SECRET_KEY`      | Secret used to validate the WhiteLotusAI application JWT               |
+| `JWT_SECRET_KEY`      | Secret used to validate the Nexesis application JWT               |
 | `JWT_ALGORITHM`       | Algorithm configured for JWT validation                                |
 | `INTERNAL_SECRET`     | Secret used for internal-service authentication                        |
 | `FRONTEND_URL`        | Frontend destination after OAuth processing                            |
@@ -331,7 +331,7 @@ The current code stores an empty verifier for the Teams state entry and does not
 sequenceDiagram
     autonumber
     actor User
-    participant WL as WhiteLotusAI
+    participant WL as Nexesis
     participant Entra as Microsoft identity platform
     participant Store as Token storage
 
@@ -349,7 +349,7 @@ sequenceDiagram
     Note over WL,Store: Verify state expiry, single use, tenant policy, and secure token storage.
 ```
 
-The authorization-start endpoint also receives the WhiteLotusAI JWT through a query parameter. Query-string credentials can be exposed through browser history, proxy logs, and monitoring infrastructure.
+The authorization-start endpoint also receives the Nexesis JWT through a query parameter. Query-string credentials can be exposed through browser history, proxy logs, and monitoring infrastructure.
 
 The token-exchange failure path logs the provider response body. Review and sanitize this logging path so credentials and sensitive provider details are not written to logs.
 
@@ -521,7 +521,7 @@ Do not solve connection problems by placing credentials in source code, URLs, lo
 
 * [ ] The flow implements the intended PKCE protection, if required by the chosen application flow.
 
-* [ ] Tokens are associated with the correct WhiteLotusAI user.
+* [ ] Tokens are associated with the correct Nexesis user.
 
 * [ ] Tenant restrictions are enforced consistently.
 

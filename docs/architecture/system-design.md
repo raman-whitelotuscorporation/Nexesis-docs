@@ -1,21 +1,21 @@
 ---
 title: System Design
-description: System architecture, service boundaries, communication patterns, infrastructure dependencies, and design risks of WhiteLotusAI.
+description: System architecture, service boundaries, communication patterns, infrastructure dependencies, and design risks of Nexesis.
 ---
 
-#:material-pencil-ruler: WhiteLotusAI — System Design
+#:material-pencil-ruler: Nexesis — System Design
 
 > **Document type:** System Design Specification  
 > **Product stage:** Beta  
 > **Status:** Source-inspected baseline; runtime verification pending  
 > **Audience:** Software Engineers, QA Engineers, DevOps, Security Reviewers, and Technical Stakeholders  
-> **Organization:** Whitelotus Corporation
+> **Organization:** Nexesis
 
 ---
 
 ## 1. Purpose and Scope
 
-This document defines the system-level design of **WhiteLotusAI**, including its application components, service boundaries, communication mechanisms, supporting infrastructure, deployment considerations, and outstanding architectural questions.
+This document defines the system-level design of **Nexesis**, including its application components, service boundaries, communication mechanisms, supporting infrastructure, deployment considerations, and outstanding architectural questions.
 
 It establishes a common technical reference for implementation, testing, maintenance, and future architectural decisions.
 
@@ -40,7 +40,7 @@ Detailed API contracts, database schemas, integration-specific behavior, and dep
 
 ## 2. System Design Overview
 
-WhiteLotusAI follows a multi-service architecture combining a Next.js frontend, a FastAPI API gateway, dedicated application services, message-driven workers, and supporting infrastructure.
+Nexesis follows a multi-service architecture combining a Next.js frontend, a FastAPI API gateway, dedicated application services, message-driven workers, and supporting infrastructure.
 
 The system uses synchronous HTTP communication for web-facing and service API operations, alongside RabbitMQ messaging for selected inter-service requests and background processing.
 
@@ -268,7 +268,7 @@ The inspected RAG source uses FastEmbed and PostgreSQL/pgvector. It initializes 
 
 ## 5. Inter-Service Communication
 
-WhiteLotusAI uses HTTP and RabbitMQ for distinct interaction patterns. The communication contract must be understood in terms of the initiating component, destination, transport, payload, and expected response.
+Nexesis uses HTTP and RabbitMQ for distinct interaction patterns. The communication contract must be understood in terms of the initiating component, destination, transport, payload, and expected response.
 
 ### 5.1 HTTP request/response
 
@@ -521,7 +521,7 @@ Document changes should be reviewed alongside relevant code changes so that arch
     <span class="wl-doc-card__icon" aria-hidden="true">⌘</span>
     <strong class="wl-doc-card__title">Architecture Overview</strong>
     <p class="wl-doc-card__description">
-      Explore WhiteLotusAI's high-level architecture, core components, service boundaries, and system relationships.
+      Explore Nexesis's high-level architecture, core components, service boundaries, and system relationships.
     </p>
     <a class="wl-doc-card__link" href="overview.md">
       Explore architecture <span aria-hidden="true">→</span>

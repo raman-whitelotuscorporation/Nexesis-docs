@@ -1,11 +1,11 @@
 ---
 title: Integration Capability and Compliance Matrix
-description: Source-reviewed inventory of WhiteLotusAI integration capabilities, OAuth permissions, read-only restrictions, and release verification requirements.
+description: Source-reviewed inventory of Nexesis integration capabilities, OAuth permissions, read-only restrictions, and release verification requirements.
 ---
 
 # :material-grid: Integration Capability and Compliance Matrix
 
-This document provides a consolidated inventory of the capabilities identified in the WhiteLotusAI integration source code. It distinguishes read operations from write-capable operations and defines the verification evidence required before approving a strictly read-only deployment.
+This document provides a consolidated inventory of the capabilities identified in the Nexesis integration source code. It distinguishes read operations from write-capable operations and defines the verification evidence required before approving a strictly read-only deployment.
 
 !!! info "Documentation status"
 

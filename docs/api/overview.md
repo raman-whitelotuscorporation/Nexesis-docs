@@ -1,11 +1,11 @@
 ---
 title: API Reference
-description: Source-derived overview of WhiteLotusAI gateway routes, integration endpoints, authentication considerations, and outstanding API verification work.
+description: Source-derived overview of Nexesis gateway routes, integration endpoints, authentication considerations, and outstanding API verification work.
 ---
 
 # :material-api: API Reference
 
-This page summarizes the HTTP API surfaces identified during source-code inspection of WhiteLotusAI. It is intended as an engineering orientation page, not as a complete OpenAPI contract.
+This page summarizes the HTTP API surfaces identified during source-code inspection of Nexesis. It is intended as an engineering orientation page, not as a complete OpenAPI contract.
 
 !!! warning "Reference status: source-derived; runtime verification pending"
     The route inventory below does **not** certify that every endpoint is operational, secure, externally reachable, tested, or available in a deployed environment. Confirm the implementation, configuration, tests, and deployed routing before treating an entry as a client-facing API contract.
@@ -15,7 +15,7 @@ Detailed integration behaviour belongs in the corresponding integration pages. R
 
 ## 1. API architecture
 
-WhiteLotusAI uses a REST API gateway alongside supporting services. The gateway's API root is configurable through `API_ROOT`, which defaults to `/api` in the inspected source.
+Nexesis uses a REST API gateway alongside supporting services. The gateway's API root is configurable through `API_ROOT`, which defaults to `/api` in the inspected source.
 
 ```mermaid
 %%{init: {
@@ -308,7 +308,7 @@ For each endpoint, verify and document:
 
 ## 4 Read-only operating requirement
 
-WhiteLotusAI's current documentation work treats read-only integration behaviour as a requirement that must be verified against the application.
+Nexesis's current documentation work treats read-only integration behaviour as a requirement that must be verified against the application.
 
 The source inventory contains state-changing route families, including message sending, issue creation, calendar event creation and deletion, file modification, permission changes, email mutations, and document management operations. Their presence in source is an audit finding; it does not prove that every operation is exposed to every user or has been exercised successfully.
 
@@ -428,7 +428,7 @@ Update this reference as endpoint implementations, route exposure, authenticatio
     <span class="wl-doc-card__icon" aria-hidden="true">◇</span>
     <strong class="wl-doc-card__title">Architecture Overview</strong>
     <p class="wl-doc-card__description">
-      Explore system components, service boundaries, request routing, and the API gateway's role within WhiteLotusAI.
+      Explore system components, service boundaries, request routing, and the API gateway's role within Nexesis.
     </p>
     <a class="wl-doc-card__link" href="../architecture/overview.md">
       Explore architecture <span aria-hidden="true">→</span>

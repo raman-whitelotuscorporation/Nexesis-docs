@@ -1,11 +1,11 @@
 ---
 title: Third-Party Integrations
-description: Integration architecture, provider inventory, authentication, read-only enforcement, and operational readiness requirements for WhiteLotusAI.
+description: Integration architecture, provider inventory, authentication, read-only enforcement, and operational readiness requirements for Nexesis.
 ---
 
 # :material-connection: Third-Party Integrations
 
-This document describes the third-party integrations represented in WhiteLotusAI's source code and establishes the documentation, security, and verification requirements for enabling them.
+This document describes the third-party integrations represented in Nexesis's source code and establishes the documentation, security, and verification requirements for enabling them.
 
 It serves as the entry point for provider-specific documentation, integration architecture, authentication and authorization, data protection, operational reliability, and testing.
 
@@ -17,7 +17,7 @@ It serves as the entry point for provider-specific documentation, integration ar
 
 ## 1. Integration inventory
 
-WhiteLotusAI contains plugin implementations for six external services.
+Nexesis contains plugin implementations for six external services.
 
 | Integration | Backend registration | Frontend catalogue | Read-only compliance |
 |---|---|---|---|
@@ -48,7 +48,7 @@ These states are independent. Documentation must report each state accurately ra
 
 ## 2. Integration architecture
 
-WhiteLotusAI separates plugin orchestration from provider-specific integration handling. The chat service registers plugins and their tools, while the integrations service contains provider-related clients, handlers, OAuth routes, and token-management functionality.
+Nexesis separates plugin orchestration from provider-specific integration handling. The chat service registers plugins and their tools, while the integrations service contains provider-related clients, handlers, OAuth routes, and token-management functionality.
 
 The precise execution path can vary by provider and operation. The following diagram illustrates the conceptual flow; it is not a claim that every provider follows an identical runtime path.
 
@@ -140,7 +140,7 @@ That control applies to the Chat tool-dispatch path. It does not establish equiv
 
 !!! danger "Release-blocking security requirement"
 
-    Do not describe WhiteLotusAI as read-only compliant until backend enforcement and the applicable security tests demonstrate that write-capable and destructive operations cannot execute through any supported path.
+    Do not describe Nexesis as read-only compliant until backend enforcement and the applicable security tests demonstrate that write-capable and destructive operations cannot execute through any supported path.
 
 ### :material-gavel: Required enforcement controls
 
@@ -234,7 +234,7 @@ Do not assume a tool is usable simply because it appears in a source file. Verif
 
 ## 6. Reliability and error handling
 
-External providers introduce dependencies outside WhiteLotusAI's direct control. Each integration must document its actual reliability behavior rather than inheriting assumptions from another provider's implementation.
+External providers introduce dependencies outside Nexesis's direct control. Each integration must document its actual reliability behavior rather than inheriting assumptions from another provider's implementation.
 
 Review and test:
 

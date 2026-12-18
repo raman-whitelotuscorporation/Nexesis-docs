@@ -1,13 +1,13 @@
 ---
 title: Deployment Overview
-description: Deployment principles, release lifecycle, configuration security, operational verification, and rollback requirements for WhiteLotusAI.
+description: Deployment principles, release lifecycle, configuration security, operational verification, and rollback requirements for Nexesis.
 ---
 
 # :material-rocket-launch-outline: Deployment Overview
 
 > **Deployment status:** Reference deployment guide. The actual deployment topology, service commands, health checks, and infrastructure configuration must be verified against the repository and deployment environment before release approval.
 
-This guide establishes a consistent approach to deploying, validating, monitoring, and rolling back **WhiteLotusAI**. It defines the operational requirements for reproducible releases while distinguishing documented deployment practices from implementation details that still require verification.
+This guide establishes a consistent approach to deploying, validating, monitoring, and rolling back **Nexesis**. It defines the operational requirements for reproducible releases while distinguishing documented deployment practices from implementation details that still require verification.
 
 !!! info "Scope and evidence"
 

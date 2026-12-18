@@ -1,11 +1,11 @@
 ---
 title: API Rate Limits and Operational Limits
-description: Rate limiting, bounded requests, provider throttling, timeout handling, and verification guidance for WhiteLotusAI APIs and integrations.
+description: Rate limiting, bounded requests, provider throttling, timeout handling, and verification guidance for Nexesis APIs and integrations.
 ---
 
 # :material-speedometer: API Rate Limits and Operational Limits
 
-Understand how WhiteLotusAI should bound incoming requests, protect service resources, and handle throttling across external integrations.
+Understand how Nexesis should bound incoming requests, protect service resources, and handle throttling across external integrations.
 
 !!! info "Documentation status"
 
@@ -285,7 +285,7 @@ For each confirmed limit, record the following evidence:
 
 When a limit is exceeded or a dependency becomes throttled:
 
-1. Identify whether the restriction originates in WhiteLotusAI, its infrastructure, or the external provider.
+1. Identify whether the restriction originates in Nexesis, its infrastructure, or the external provider.
 2. Check the affected endpoint, integration, and configured request parameters.
 3. Inspect sanitized logs and metrics for repeated requests, timeout patterns, and retry amplification.
 4. Verify that retries remain within the configured attempt and elapsed-time budgets.

@@ -1,11 +1,11 @@
 ---
 title: Gmail Integration
-description: Architecture, OAuth authentication, API endpoints, query processing, security findings, and verification requirements for WhiteLotusAI's Gmail integration.
+description: Architecture, OAuth authentication, API endpoints, query processing, security findings, and verification requirements for Nexesis's Gmail integration.
 ---
 
 # :material-gmail: Gmail Integration
 
-The Gmail integration enables WhiteLotusAI to retrieve, search, and analyze email data through conversational requests. The inspected implementation also contains email-writing and mailbox-modification capabilities, which must be restricted before the integration can be approved for strict read-only operation.
+The Gmail integration enables Nexesis to retrieve, search, and analyze email data through conversational requests. The inspected implementation also contains email-writing and mailbox-modification capabilities, which must be restricted before the integration can be approved for strict read-only operation.
 
 > **Documentation status:** Source-reviewed. End-to-end behavior, authorization boundaries, and read-only enforcement remain to be verified.
 

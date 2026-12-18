@@ -1,6 +1,6 @@
 ---
 title: Threat Model
-description: Security threats, trust boundaries, read-only enforcement requirements, and verification criteria for WhiteLotusAI.
+description: Security threats, trust boundaries, read-only enforcement requirements, and verification criteria for Nexesis.
 ---
 
 # :material-shield-bug: Threat Model
@@ -15,11 +15,11 @@ description: Security threats, trust boundaries, read-only enforcement requireme
 
 ## 1. Purpose
 
-This document identifies security threats affecting WhiteLotusAI and defines the mitigations, verification activities, and evidence required to manage them.
+This document identifies security threats affecting Nexesis and defines the mitigations, verification activities, and evidence required to manage them.
 
-WhiteLotusAI combines AI orchestration with external integrations that may expose confidential email, calendar events, collaboration messages, documents, and issue-tracking data. This creates trust boundaries between users, application services, language models, integration clients, external providers, and persistent storage.
+Nexesis combines AI orchestration with external integrations that may expose confidential email, calendar events, collaboration messages, documents, and issue-tracking data. This creates trust boundaries between users, application services, language models, integration clients, external providers, and persistent storage.
 
-The initial integration phase is **strictly read-only**. WhiteLotusAI must not create, send, modify, delete, share, or otherwise mutate data in connected services.
+The initial integration phase is **strictly read-only**. Nexesis must not create, send, modify, delete, share, or otherwise mutate data in connected services.
 
 This threat model establishes the security requirements for that operating model. It does not certify that the controls described here have been implemented or independently validated.
 
@@ -77,7 +77,7 @@ The exact provider operations, OAuth scopes, endpoints, and execution paths must
 
 ## 4. Trust boundaries and architecture
 
-The following conceptual diagram identifies the principal trust boundaries relevant to WhiteLotusAI's security review. It is a threat-model view, not a claim that every connection or enforcement point has been verified in the deployed system.
+The following conceptual diagram identifies the principal trust boundaries relevant to Nexesis's security review. It is a threat-model view, not a claim that every connection or enforcement point has been verified in the deployed system.
 
 ```mermaid
 flowchart TB
@@ -244,7 +244,7 @@ async def authorize_tool_execution(
 
 !!! note "Implementation requirements"
 
-    The example uses illustrative function and exception names. Adapt it to the actual WhiteLotusAI service boundaries and error-handling conventions. Authorization must be enforced in the real execution path, not only in a wrapper that other handlers can bypass.
+    The example uses illustrative function and exception names. Adapt it to the actual Nexesis service boundaries and error-handling conventions. Authorization must be enforced in the real execution path, not only in a wrapper that other handlers can bypass.
 
 ### :material-shield-check: Read-only acceptance criteria
 
@@ -433,7 +433,7 @@ The project owner or designated security reviewer must review outstanding high-r
     <span class="wl-doc-card__icon" aria-hidden="true">🛡</span>
     <strong class="wl-doc-card__title">Security Overview</strong>
     <p class="wl-doc-card__description">
-      Security objectives, trust boundaries, core protection mechanisms, and verification expectations across WhiteLotusAI.
+      Security objectives, trust boundaries, core protection mechanisms, and verification expectations across Nexesis.
     </p>
     <a class="wl-doc-card__link" href="overview.md">
       Explore Security Overview <span aria-hidden="true">→</span>

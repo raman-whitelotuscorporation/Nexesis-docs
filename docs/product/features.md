@@ -1,13 +1,13 @@
 ---
 title: Feature Catalogue
-description: Repository-backed overview of WhiteLotusAI capabilities, integration tools, verification states, and read-only release requirements.
+description: Repository-backed overview of Nexesis capabilities, integration tools, verification states, and read-only release requirements.
 ---
 
 # :material-view-grid: Feature Catalogue
 
 > **Product capability reference**
 >
-> This catalogue describes capabilities represented in the WhiteLotusAI repository[^1]. It separates evidence of implementation from proof of successful runtime behavior.
+> This catalogue describes capabilities represented in the Nexesis repository[^1]. It separates evidence of implementation from proof of successful runtime behavior.
 
 
 !!! info "Documentation status: source-inspected baseline"
@@ -15,7 +15,7 @@ description: Repository-backed overview of WhiteLotusAI capabilities, integratio
 
 ## 1. Purpose and interpretation
 
-This document is the working catalogue of product capabilities represented in the current WhiteLotusAI source code. It is intended to help product, engineering, QA, security, and operations teams understand what is present and what remains to be demonstrated.
+This document is the working catalogue of product capabilities represented in the current Nexesis source code. It is intended to help product, engineering, QA, security, and operations teams understand what is present and what remains to be demonstrated.
 
 Four evidence states must be kept distinct:
 

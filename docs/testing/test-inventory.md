@@ -1,11 +1,11 @@
 ---
 title: Test Inventory
-description: Inventory of WhiteLotusAI automated tests, repository-level test scripts, verification gaps, and execution evidence.
+description: Inventory of Nexesis automated tests, repository-level test scripts, verification gaps, and execution evidence.
 ---
 
 # :material-archive-search-outline: Test Inventory
 
-This document inventories test files and manual test scripts identified in the available WhiteLotusAI repository snapshot. It records their locations, apparent testing scope, execution considerations, and areas requiring further verification.
+This document inventories test files and manual test scripts identified in the available Nexesis repository snapshot. It records their locations, apparent testing scope, execution considerations, and areas requiring further verification.
 
 The inventory supports test discovery and maintenance. It does not independently establish test correctness, verified coverage, or release readiness.
 
