@@ -219,7 +219,7 @@ The following commands illustrate a common PostgreSQL logical backup and restora
     pg_dump \
       --format=custom \
       --no-owner \
-      --file=whitelotus_backup.dump \
+      --file=nexesis_backup.dump \
       "$DATABASE_URL"
     ```
 
@@ -228,7 +228,7 @@ The following commands illustrate a common PostgreSQL logical backup and restora
 === "Inspect a backup"
 
     ```bash
-    pg_restore --list whitelotus_backup.dump
+    pg_restore --list nexesis_backup.dump
     ```
 
     This lists archive contents. It does not prove that every database object can be restored successfully or that the application will work afterward.
@@ -236,12 +236,12 @@ The following commands illustrate a common PostgreSQL logical backup and restora
 === "Restore into an isolated database"
 
     ```bash
-    createdb whitelotus_recovery
+    createdb nexesis_recovery
 
     pg_restore \
       --exit-on-error \
-      --dbname=whitelotus_recovery \
-      whitelotus_backup.dump
+      --dbname=nexesis_recovery \
+      nexesis_backup.dump
     ```
 
     Run this only against an authorized recovery target with appropriate privileges. Review ownership, roles, extensions, and schema requirements before treating the result as usable.

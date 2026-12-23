@@ -135,7 +135,7 @@ generator = false
 
 [[project.extra.social]]
 icon = "fontawesome/brands/gitlab"
-link = "https://gitlab.com/sunilkunkekar/whitelotus_ai/-/tree/e3919418877a8a2db07b17523fe54d01394e4a44/"
+link = "https://gitlab.com/sunilkunkekar/nexesis_ai/-/tree/e3919418877a8a2db07b17523fe54d01394e4a44/"
 
 [project.markdown_extensions]
 tables = {}

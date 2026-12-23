@@ -280,7 +280,7 @@ Run repository commands from the appropriate project root. Review output before 
 ### 8.1 Documentation build
 
 ```bash
-cd WhitelotusAI_docs
+cd Nexesis_docs
 
 zensical build --clean --strict
 git diff --check
