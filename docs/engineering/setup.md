@@ -161,8 +161,8 @@ Confirm that the Python interpreter selected by `uv` is compatible with the targ
 Clone the repository URL and branch approved by the project maintainers.
 
 ```bash
-git clone https://gitlab.com/sunilkunkekar/whitelotus_ai.git
-cd whitelotus_ai
+git clone https://gitlab.com/sunilkunkekar/Nexesis_AI.git
+cd Nexesis_AI
 ```
 
 If `dev-master` is the intended development branch, check it out explicitly:
