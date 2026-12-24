@@ -1,36 +1,35 @@
 # Nexesis Documentation
 
-Official documentation repository for the Nexesis project. 
+Official documentation for the Nexesis project.
 
 ## Purpose
 
-This repository maintains the product, engineering, architecture, API, integration, security, testing, deployment, and operational documentation associated with Nexesis.
+This repository maintains the product, engineering, architecture, API, integration, security, testing, deployment, and operational documentation for Nexesis.
 
-The documentation is intended for developers, QA engineers, DevOps engineers, technical leads, product stakeholders, and future maintainers.
+Intended audience: developers, QA engineers, DevOps engineers, technical leads, product stakeholders, and future maintainers.
 
 ## Technology
 
-* Documentation format: Markdown
-* Documentation framework: MkDocs
-* Theme: Material for MkDocs
-* Search: MkDocs Material search plugin
-* Version control: Git
-* Automated validation: GitHub Actions
+| Area      | Tool                  |
+| --------- | --------------------- |
+| Format    | Markdown              |
+| Framework | Zensical              |
+| Theme     | Classic (dark/light)  |
+| Config    | `zensical.toml`       |
 
 ## Prerequisites
 
-* Python 3.10 or a compatible version supported by the selected MkDocs dependencies
-* pip
-* Git
+- Python 3.12 or later
+- pip
 
-## Installation
+## Quick start (local dev)
 
-Create a virtual environment and install the documentation dependencies.
+### 1. Create a virtual environment and install dependencies
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+pip install zensical
 ```
 
 On Windows PowerShell:
@@ -38,24 +37,37 @@ On Windows PowerShell:
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+pip install zensical
 ```
 
-## Run locally
+### 2. Serve locally
 
 ```bash
-mkdocs serve
+zensical serve
 ```
 
-Open the local URL displayed by MkDocs in your browser.
+Open the local URL shown in the terminal.
 
-## Build the website
+### 3. Build
 
 ```bash
-mkdocs build --strict
+zensical build --clean --strict
 ```
 
-The generated website is placed in the `site/` directory.
+Output is placed in the `site/` directory.
+
+---
+
+## Run with Docker
+
+```bash
+docker build -t nexesis-docs .
+docker run -d -p 3001:3001 --name nexesis-docs nexesis-docs
+```
+
+Open [http://localhost:3001](http://localhost:3001).
+
+---
 
 ## Documentation principles
 
@@ -64,17 +76,17 @@ The generated website is placed in the `site/` directory.
 3. Security-sensitive values must never be committed.
 4. API contracts must document authentication, validation, responses, and error behavior.
 5. Planned functionality must be clearly distinguished from implemented functionality.
-6. Documentation changes must be reviewed alongside relevant application changes.
+6. Documentation changes must be reviewed alongside the relevant application changes.
 
 ## Contribution workflow
 
 1. Create a feature branch.
-2. Update the relevant Markdown files.
+2. Update the relevant Markdown files under `docs/`.
 3. Validate navigation, links, examples, and technical accuracy.
-4. Run `mkdocs build --strict`.
+4. Run `zensical build --clean --strict`.
 5. Open a pull request for review.
 6. Merge only after required checks pass.
 
 ## Documentation status
 
-The repository structure is a proposed baseline. Each page must be validated against the current Nexesis implementation before it is considered authoritative.
+Each page must be validated against the current Nexesis implementation before it is considered authoritative.
